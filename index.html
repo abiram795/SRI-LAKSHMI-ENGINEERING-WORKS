@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium engineering company specializing in aluminium windows, designer doors, glass partitions, glass railings, toughened glass, and artificial turf installation. Quality craftsmanship for homes and commercial projects.">
+    <meta name="keywords" content="aluminium windows, designer doors, glass partitions, glass railings, toughened glass, artificial turf, engineering solutions">
+    <meta name="author" content="SRI LAKSHMI ENGINEERING WORKS">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SRI LAKSHMI ENGINEERING WORKS | Premium Windows, Doors & Glass Solutions">
+    <meta property="og:description" content="Premium aluminium systems, designer doors, glass installations and artificial turf for homes and commercial projects.">
+    <meta property="og:image" content="images/hero-villa.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://srilakshmiengineering.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SRI LAKSHMI ENGINEERING WORKS | Premium Solutions">
+    <meta name="twitter:description" content="Premium aluminium systems, designer doors, glass installations and artificial turf.">
+
+    <title>SRI LAKSHMI ENGINEERING WORKS | Premium Windows, Doors & Glass Solutions</title>
+
+    <!-- Preload Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- PWA -->
+    <meta name="theme-color" content="#0F172A">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "SRI LAKSHMI ENGINEERING WORKS",
+        "description": "Premium engineering company specializing in aluminium windows, designer doors, glass partitions, glass railings, toughened glass, and artificial turf installation.",
+        "image": "images/hero-villa.png",
+        "telephone": "+971-50-123-4567",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Business Bay, Tower A, Office 1204",
+            "addressLocality": "Dubai",
+            "addressCountry": "AE"
+        },
+        "openingHours": "Mo-Sa 08:00-18:00",
+        "priceRange": "₹₹₹"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                        <rect x="2" y="2" width="32" height="32" rx="4" stroke="#D4AF37" stroke-width="2"/>
+                        <rect x="8" y="8" width="8" height="8" fill="#D4AF37" opacity="0.8"/>
+                        <rect x="20" y="8" width="8" height="8" fill="#D4AF37" opacity="0.6"/>
+                        <rect x="8" y="20" width="8" height="8" fill="#D4AF37" opacity="0.4"/>
+                        <rect x="20" y="20" width="8" height="8" fill="#D4AF37" opacity="0.9"/>
+                    </svg>
+                </span>
+                <span class="logo-text">SRI LAKSHMI <span class="logo-accent">ENGINEERING WORKS</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <button class="search-toggle" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                </button>
+        
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Modal -->
+  
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="images/hero-villa.png" alt="Modern luxury villa with premium aluminium windows" loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+            <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+            <div class="hero-content" id="heroContent">
+                <div class="hero-badge reveal">
+                    <span class="badge-dot"></span>
+                    Premium Engineering Solutions
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line reveal">Engineering Excellence In</span>
+                    <span class="title-line title-accent reveal">Windows, Gates, Grill, Fabrication works </span>
+                </h1>
+                <p class="hero-subtitle reveal">
+                    Premium aluminium systems, designer doors installations and artificial turf for homes and commercial projects.
+                </p>
+                <div class="hero-buttons reveal">
+
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-lg">
+                        <span>Explore Services</span>
+                    </a>
+                </div>
+                <div class="hero-stats reveal">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="20">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Years</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1000">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="24">0</span><span class="stat-suffix">/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="scroll-indicator">
+                        <div class="scroll-dot"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT SECTION ==================== -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Building Spaces That <span class="text-accent">Inspire</span></h2>
+                    <p class="section-subtitle">We provide innovative engineering solutions with premium quality windows, doors, glass systems and artificial turf installations designed for durability, elegance and performance.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card reveal" data-delay="0">
+                        <div class="about-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="about-card-title">Certified Engineers</h3>
+                        <p class="about-card-text">Our team consists of certified professionals with years of expertise in premium glass and aluminium solutions.</p>
+                    </div>
+                    <div class="about-card reveal" data-delay="100">
+                        <div class="about-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3 class="about-card-title">Premium Materials</h3>
+                        <p class="about-card-text">We source only the finest materials globally, ensuring longevity, beauty and exceptional performance in every project.</p>
+                    </div>
+                    <div class="about-card reveal" data-delay="200">
+                        <div class="about-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3 class="about-card-title">Warranty Service</h3>
+                        <p class="about-card-text">Complete peace of mind with our comprehensive warranty coverage and dedicated after-sales support team.</p>
+                    </div>
+                    <div class="about-card reveal" data-delay="300">
+                        <div class="about-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3 class="about-card-title">Modern Technology</h3>
+                        <p class="about-card-text">State-of-the-art manufacturing processes and cutting-edge technology for precision-engineered products.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SERVICES SECTION ==================== -->
+        <section class="section section-alt" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Our Services</span>
+                    <h2 class="section-title">Premium Engineering <span class="text-accent">Solutions</span></h2>
+                    <p class="section-subtitle">Comprehensive range of premium products and services tailored to your exact specifications.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+              <article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/photo-1.jpeg" alt="Modern aluminium gate with designer perforated panels" loading="lazy">
+        <div class="service-card-badge">Popular</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">Designer Gates</h3>
+
+        <p class="service-card-text">
+            Premium aluminium gates crafted with modern diagonal slat designs and laser-cut perforated panels,
+            offering superior durability, security, and contemporary aesthetics for residential and commercial properties.
+        </p>
+
+        <ul class="service-features">
+            <li>Main Entrance Gates</li>
+            <li>Sliding Gates</li>
+            <li>Swing Gates</li>
+            <li>Laser Cut Designs</li>
+            <li>Powder Coated Finish</li>
+            <li>Custom Modern Patterns</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</article>
+
+                    <!-- Service 2 -->
+                    <article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/photo-3.jpeg" alt="Laser cut designer aluminium gate with Tree of Life pattern" loading="lazy">
+        <div class="service-card-badge">Premium</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">Laser Cut Designer Gates</h3>
+
+        <p class="service-card-text">
+            Elevate your entrance with custom laser-cut designer gates featuring artistic patterns,
+            premium powder-coated finishes, and personalized name engraving. Crafted for elegance,
+            durability, and modern luxury living.
+        </p>
+
+        <ul class="service-features">
+            <li>Laser Cut Tree Designs</li>
+            <li>Custom Name Engraving</li>
+            <li>Premium Powder Coating</li>
+            <li>Decorative Entrance Gates</li>
+            <li>Rust Resistant Finish</li>
+            <li>Luxury Villa Gates</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</article>
+                    <!-- Service 3 -->
+                    <article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/photo-4.jpeg" alt="Premium roofing sheet installation" loading="lazy">
+        <div class="service-card-badge">Popular</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">Roofing Solutions</h3>
+
+        <p class="service-card-text">
+            High-quality roofing systems designed for superior weather resistance,
+            thermal insulation, and long-lasting performance. Available in modern
+            terracotta finishes to enhance both aesthetics and durability.
+        </p>
+
+        <ul class="service-features">
+            <li>Metal Roofing Sheets</li>
+            <li>Terracotta Roof Design</li>
+            <li>Heat Resistant Roofing</li>
+            <li>Weatherproof Installation</li>
+            <li>Industrial & Residential Roofs</li>
+            <li>Long Lasting Finish</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</article>
+
+<article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/photo-7.jpeg" alt="Custom metal window grill design" loading="lazy">
+        <div class="service-card-badge">Custom</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">Window Grills & Safety Frames</h3>
+
+        <p class="service-card-text">
+            Elegant and durable window grills crafted with precision to provide
+            enhanced security, ventilation, and a modern architectural appearance.
+            Custom designs are available to match every home style.
+        </p>
+
+        <ul class="service-features">
+            <li>Modern Grill Designs</li>
+            <li>MS & Aluminium Frames</li>
+            <li>Rust Resistant Coating</li>
+            <li>Custom Sizes Available</li>
+            <li>Strong Security Design</li>
+            <li>Premium Powder Finish</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</article>
+
+                    <!-- Service 5 -->
+<article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/photo-10.jpeg" alt="Pre Engineered Building and Industrial Shed" loading="lazy">
+        <div class="service-card-badge">Industrial</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">PEB & Industrial Sheds</h3>
+
+        <p class="service-card-text">
+            We design and construct high-quality Pre-Engineered Buildings (PEB),
+            industrial sheds, warehouses, and factory structures with premium
+            roofing and wall cladding systems for maximum durability and efficiency.
+        </p>
+
+        <ul class="service-features">
+            <li>Industrial Sheds</li>
+            <li>PEB Structures</li>
+            <li>Warehouse Buildings</li>
+            <li>Metal Roofing Systems</li>
+            <li>Wall Cladding Sheets</li>
+            <li>Custom Fabrication</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+    </article>
+    <article class="service-card reveal" data-delay="0">
+    <div class="service-card-img">
+        <img src="images/project-villa.jpeg" alt="Roofing and exterior metal fabrication" loading="lazy">
+        <div class="service-card-badge">Featured</div>
+    </div>
+
+    <div class="service-card-body">
+        <h3 class="service-card-title">Roofing & Exterior Fabrication</h3>
+
+        <p class="service-card-text">
+            Transform your home with premium roofing systems, balcony cladding,
+            staircase railings, and custom exterior metal works designed for
+            durability, weather resistance, and modern architectural elegance.
+        </p>
+
+        <ul class="service-features">
+            <li>Terracotta Roofing Sheets</li>
+            <li>Balcony Cladding</li>
+            <li>MS Staircase Railings</li>
+            <li>Canopy & Roof Extensions</li>
+            <li>Designer Entrance Gates</li>
+            <li>Custom Exterior Works</li>
+        </ul>
+
+        <a href="#contact" class="service-link">
+            Get Quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</article>
+</div> <!-- services-grid -->
+</div> <!-- container -->
+</section>
+
+                    <!-- Service 6 -->
+                     
+
+        <!-- ==================== PROJECTS / GALLERY SECTION ==================== -->
+       <section class="section" id="projects">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Portfolio</span>
+            <h2 class="section-title">Featured <span class="text-accent">Projects</span></h2>
+            <p class="section-subtitle">Explore our portfolio of completed projects showcasing craftsmanship and engineering excellence.</p>
+        </div>
+        <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="gates">Gates</button>
+            <button class="filter-btn" data-filter="roofing">Roofing & Structure</button>
+            <button class="filter-btn" data-filter="turf">Turf & Sports</button>
+            <button class="filter-btn" data-filter="fabrication">Fabrication</button>
+            <button class="filter-btn" data-filter="stairs">Stairs & Railings</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Project 1: Modern Compound Gate (photo-1.jpeg) -->
+            <div class="gallery-item" data-category="gates">
+                <img src="images/photo-1.jpeg" alt="Modern CNC Compound Gate" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Modern Compound Gate</h4>
+                    <p>Residential Installation</p>
+                    <span class="gallery-tag">Gates</span>
+                    <button class="gallery-view" data-img="images/photo-1.jpeg" data-title="Modern Compound Gate" data-desc="Custom-designed dark gray iron compound gate with geometric CNC pattern inserts.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 2: Turf Nets Structure (photo-2.jpeg) -->
+            <div class="gallery-item" data-category="turf">
+                <img src="images/photo-2.jpeg" alt="Cricket Turf Net Framing" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Sports Turf Framing</h4>
+                    <p>Outdoor Cricket Academy</p>
+                    <span class="gallery-tag">Turf & Sports</span>
+                    <button class="gallery-view" data-img="images/photo-2.jpeg" data-title="Sports Turf Framing" data-desc="Heavy-duty green coated pipe framing setup for net cricket practice pitches and artificial turf laying.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 3: Kalpaka Residency Tree Gate (photo-3.jpeg) -->
+            <div class="gallery-item" data-category="gates">
+                <img src="images/photo-3.jpeg" alt="Kalpaka Residency Tree Design Gate" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Kalpaka Residency Gate</h4>
+                    <p>Artistic Estate Gate</p>
+                    <span class="gallery-tag">Gates</span>
+                    <button class="gallery-view" data-img="images/photo-3.jpeg" data-title="Kalpaka Residency Gate" data-desc="Beautifully etched gold-toned metal entrance gate featuring intricate tree silhouette laser cutting.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 4: Two-Story Blue External Cladding (photo-4.jpeg) -->
+            <div class="gallery-item" data-category="roofing">
+                <img src="images/photo-4.jpeg" alt="Residential Cladding and Windows" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Residential Structure</h4>
+                    <p>Multi-Story House</p>
+                    <span class="gallery-tag">Roofing & Structure</span>
+                    <button class="gallery-view" data-img="images/photo-4.jpeg" data-title="Residential Cladding" data-desc="Top floor metal wall panel cladding matched with structural framework and awning window framing.">View Details</button>
+                </div>
+            </div>
+       <!-- Project 6: Window Grill Frame Structure (photo-6.jpeg) -->
+            <div class="gallery-item" data-category="Gates">
+                <img src="images/photo-6.jpeg" alt="Custom Window Grill Frame" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Custom Safety Grill</h4>
+                    <p>Workshop Production</p>
+                    <span class="gallery-tag">Gate</span>
+                    <button class="gallery-view" data-img="images/photo-6.jpeg" data-title="Custom Safety Grill" data-desc="Pre-installation alignment of a hand-welded wooden-finished iron protection frame grill.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 7: Terracotta Truss Roof Villa (photo-7.jpeg) -->
+            <div class="gallery-item" data-category="Grill">
+                <img src="images/photo-7.jpeg" alt="Traditional Roof Truss Installation" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Traditional Villa Truss</h4>
+                    <p>Residential Roofing</p>
+                    <span class="gallery-tag">Grill</span>
+                    <button class="gallery-view" data-img="images/photo-7.jpeg" data-title="Traditional Villa Truss" data-desc="Steel structural support truss system engineered for traditional clay roof tiles and wooden front design.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 8: Temple LED Sign Board Structure (photo-8.jpeg) -->
+            <div class="gallery-item" data-category="roofing">
+                <img src="images/photo-8.jpeg" alt="Temple Entrance Sign Board" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Temple Display Structure</h4>
+                    <p>Commercial Lighting Fabrication</p>
+                    <span class="gallery-tag">Fabrication</span>
+                    <button class="gallery-view" data-img="images/photo-8.jpeg" data-title="Temple Display Structure" data-desc="Heavy-duty profile cladding and mounting frame installation for illuminated neon/LED devotional boards.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 9: Industrial Warehouse Shed (photo-9.jpeg) -->
+            <div class="gallery-item" data-category="roofing">
+                <img src="images/photo-9.jpeg" alt="Industrial Manufacturing Shed" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Industrial Warehouse</h4>
+                    <p>Commercial Shed Fabrication</p>
+                    <span class="gallery-tag">Roofing & Structure</span>
+                    <button class="gallery-view" data-img="images/photo-9.jpeg" data-title="Industrial Warehouse" data-desc="Turnkey construction of steel industrial warehouse with corrugated side profile sheet panels and rolling shutter.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 10: Structural External Yellow Stairs (photo-10.jpeg) -->
+            <div class="gallery-item" data-category="fabrication">
+                <img src="images/photo-10.jpeg" alt="Bright Yellow Structural Staircase" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>External Metal Staircase</h4>
+                    <p>Outdoor Access System</p>
+                    <span class="gallery-tag">Fabrication</span>
+                    <button class="gallery-view" data-img="images/photo-10.jpeg" data-title="External Metal Staircase" data-desc="Custom fabricated steel tread step staircase painted in golden yellow with integrated continuous side-railings.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 11: Additional Fabrication Work (photo-11.jpeg) -->
+            <div class="gallery-item" data-category="stairs">
+                <img src="images/photo-11.jpeg" alt="Site Engineering Work" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Custom Site Fabrication</h4>
+                    <p>On-Site Modification</p>
+                    <span class="gallery-tag">Stairs & Railings</span>
+                    <button class="gallery-view" data-img="images/photo-11.jpeg" data-title="Custom Site Fabrication" data-desc="Precision structural assembly and engineering modifications on location.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 12: Additional Commercial Infrastructure (photo-12.jpeg) -->
+            <div class="gallery-item" data-category="roofing">
+                <img src="images/photo-12.jpeg" alt="Structural Engineering Project" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Commercial Structural Extension</h4>
+                    <p>Infrastructure Build</p>
+                    <span class="gallery-tag">Roofing & Structure</span>
+                    <button class="gallery-view" data-img="images/photo-12.jpeg" data-title="Commercial Structural Extension" data-desc="High-grade fabrication extension engineered for custom corporate requirements.">View Details</button>
+                </div>
+            </div>
+
+            <!-- Project 13: Premium Architectural Safety Installation (photo-13.jpeg) -->
+            <div class="gallery-item" data-category="turf">
+                <img src="images/photo-13.jpeg" alt="Architectural Safety Works" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Custom Safety Enclosures</h4>
+                    <p>Residential Handrails</p>
+                    <span class="gallery-tag">Turf & Sports</span>
+                    <button class="gallery-view" data-img="images/photo-13.jpeg" data-title="Custom Safety Enclosures" data-desc="Premium structural balcony grilles and side railing setups designed for long-term weather durability.">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox remains the same -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"></button>
+    <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImg">
+        <div class="lightbox-info">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+        </div>
+    </div>
+</div>
+        <!-- ==================== BEFORE/AFTER SLIDER ==================== -->
+        <section class="section section-alt" id="gallery">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Transformation</span>
+                    <h2 class="section-title">See The <span class="text-accent">Difference</span></h2>
+                    <p class="section-subtitle">Drag the slider to see the stunning transformation our solutions bring to every project.</p>
+                </div>
+                <div class="before-after-container reveal">
+                    <div class="before-after-wrapper" id="beforeAfter">
+                        <div class="before-image">
+                            <img src="images/photo-16.jpeg" alt="Before transformation">
+                            <span class="ba-label ba-label-before">Before</span>
+                        </div>
+                        <div class="after-image" id="afterImage">
+                            <img src="images/photo-15.jpeg" alt="After transformation">
+                            <span class="ba-label ba-label-after">After</span>
+                        </div>
+                        <div class="slider-handle" id="sliderHandle">
+                            <div class="slider-line"></div>
+                            <div class="slider-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M18 8l4 4-4 4"/><path d="M6 8l-4 4 4 4"/></svg>
+                            </div>
+                            <div class="slider-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== WHY CHOOSE US ==================== -->
+        <section class="section" id="why">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">The SRI LAKSHMI <span class="text-accent">ENGINEERING WORKS Advantage</span></h2>
+                    <p class="section-subtitle">Discover what sets us apart and why leading architects and homeowners trust us.</p>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card reveal" data-delay="0">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                        </div>
+                        <h3>Premium Materials</h3>
+                        <p>Only the finest sourced globally for lasting quality and beauty.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="100">0</span><span>%</span>
+                            <span class="counter-label">Quality Grade</span>
+                        </div>
+                    </div>
+                    <div class="why-card reveal" data-delay="100">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <h3>Expert Team</h3>
+                        <p>Certified engineers with decades of combined experience.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="50">0</span><span>+</span>
+                            <span class="counter-label">Experts</span>
+                        </div>
+                    </div>
+                    <div class="why-card reveal" data-delay="200">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <h3>Fast Installation</h3>
+                        <p>Efficient project delivery without compromising quality.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="48">0</span><span>hr</span>
+                            <span class="counter-label">Avg Install</span>
+                        </div>
+                    </div>
+                    <div class="why-card reveal" data-delay="300">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                        </div>
+                        <h3>Affordable Price</h3>
+                        <p>Competitive pricing without sacrificing premium quality.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="30">0</span><span>%</span>
+                            <span class="counter-label">Cost Savings</span>
+                        </div>
+                    </div>
+                    <div class="why-card reveal" data-delay="400">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3>Modern Equipment</h3>
+                        <p>State-of-the-art machinery for precision manufacturing.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="15">0</span><span>+</span>
+                            <span class="counter-label">CNC Machines</span>
+                        </div>
+                    </div>
+                    <div class="why-card reveal" data-delay="500">
+                        <div class="why-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                        </div>
+                        <h3>Customer Satisfaction</h3>
+                        <p>Our clients love us and keep coming back for more.</p>
+                        <div class="why-counter">
+                            <span class="counter-number" data-target="98">0</span><span>%</span>
+                            <span class="counter-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROCESS TIMELINE ==================== -->
+        <section class="section section-alt" id="process">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">How We Work</span>
+                    <h2 class="section-title">Our <span class="text-accent">Process</span></h2>
+                    <p class="section-subtitle">A streamlined approach to deliver excellence at every step of your project.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item reveal" data-delay="0">
+                        <div class="timeline-dot"><span>1</span></div>
+                        <div class="timeline-content">
+                            <h3>Consultation</h3>
+                            <p>We discuss your vision, requirements, and budget to create a tailored solution for your project.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" data-delay="100">
+                        <div class="timeline-dot"><span>2</span></div>
+                        <div class="timeline-content">
+                            <h3>Site Inspection</h3>
+                            <p>Our engineers visit your location for accurate measurements and technical assessment.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" data-delay="200">
+                        <div class="timeline-dot"><span>3</span></div>
+                        <div class="timeline-content">
+                            <h3>Design &amp; Planning</h3>
+                            <p>Custom designs and detailed plans crafted to match your exact specifications and aesthetics.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" data-delay="300">
+                        <div class="timeline-dot"><span>4</span></div>
+                        <div class="timeline-content">
+                            <h3>Manufacturing</h3>
+                            <p>Precision manufacturing using state-of-the-art CNC machinery and premium materials.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" data-delay="400">
+                        <div class="timeline-dot"><span>5</span></div>
+                        <div class="timeline-content">
+                            <h3>Installation</h3>
+                            <p>Professional installation by our certified team with minimal disruption to your routine.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" data-delay="500">
+                        <div class="timeline-dot"><span>6</span></div>
+                        <div class="timeline-content">
+                            <h3>Quality Check</h3>
+                            <p>Rigorous inspection and testing to ensure every detail meets our exacting quality standards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TESTIMONIALS ==================== -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">What Our Clients <span class="text-accent">Say</span></h2>
+                    <p class="section-subtitle">Real feedback from homeowners, architects and businesses who trust SRI LAKSHMI ENGINEERING WORKS.</p>
+                </div>
+                <div class="testimonials-slider reveal">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"SRI LAKSHMI ENGINEERING WORKS transformed our entire villa with stunning  windows . The quality is outstanding and the team was incredibly professional throughout the project."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #D4AF37, #0F172A);"></div>
+                                <div>
+                                    <h4>Bala suburamainum</h4>
+                                    <span>Homeowner,Kalipalayam</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"As an architect, I need partners who understand precision and design. SRI LAKSHMI ENGINEERING WORKS consistently delivers premium fabrications solutions that exceed both my expectations and my clients' expectations."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #64748B, #0F172A);"></div>
+                                <div>
+                                    <h4>Dinesh</h4>
+                                    <span>Architect, Studio R Design</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"We fitted our entire office with SRI LAKSHMI ENGINEERING WORKS partitions. The result is a modern, open workspace that our employees love. Fast installation and zero issues after 2 years of daily use."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #D4AF37, #64748B);"></div>
+                                <div>
+                                    <h4>Mohammed Hassan</h4>
+                                    <span>CEO, Tech Turf.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"The artificial turf installation for our villa garden was perfect. It looks completely natural, and we no longer worry about maintenance. Highly recommend SRI LAKSHMI ENGINEERING WORKS for any outdoor project."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #2ECC71, #0F172A);"></div>
+                                <div>
+                                    <h4>Fatima Noor</h4>
+                                    <span>Truf Tavern</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"SRI LAKSHMI ENGINEERING WORKS installed designer pivot doors at our hotel entrance. The craftsmanship is remarkable and our guests always compliment the stunning entrance design. True engineering excellence."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #E74C3C, #0F172A);"></div>
+                                <div>
+                                    <h4>Ravi Anand</h4>
+                                    <span>Tirupur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonials-nav">
+                        <button class="test-nav-btn test-prev" id="testPrev" aria-label="Previous testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        </button>
+                        <div class="test-dots" id="testDots"></div>
+                        <button class="test-nav-btn test-next" id="testNext" aria-label="Next testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== FAQ ==================== -->
+        <section class="section section-alt" id="faq">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="section-title">Frequently Asked <span class="text-accent">Questions</span></h2>
+                    <p class="section-subtitle">Find answers to common questions about our products and services.</p>
+                </div>
+                <div class="faq-container reveal">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What is the warranty on your products?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We provide a comprehensive warranty ranging from 5 to 15 years depending on the product. Aluminium windows and doors come with a 10-year warranty, glass installations with a 7-year warranty, and artificial turf with a 5-year warranty. Our warranty covers manufacturing defects, structural integrity, and finish quality.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long does installation take?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Installation timelines vary by project scope. Standard residential window installations take 2-5 days, door installations 1-2 days, glass partitions 3-7 days, and artificial turf 2-4 days. We always provide a detailed timeline during the consultation phase and adhere strictly to project deadlines.</p>
+                        </div>
+                    </div>
+                   
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you provide custom design services?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! Custom design is our specialty. We work closely with architects and homeowners to create bespoke solutions. Our in-house design team uses CAD software to create detailed 3D renderings before manufacturing, ensuring the final product matches your exact vision. Custom finishes, colors, and sizes are all available.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I request a free site inspection?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! We offer complimentary site inspections for all potential projects. Our engineers will visit your location, take precise measurements, assess structural requirements, and provide professional recommendations. Simply fill out our contact form or call us to schedule a convenient time for the inspection.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+
+        <!-- ==================== CONTACT SECTION ==================== -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Contact Us</span>
+                    <h2 class="section-title">Let's Start Your <span class="text-accent">Project</span></h2>
+                    <p class="section-subtitle">Fill out the form below and our team will get back to you within 24 hours.</p>
+                </div>
+                <div class="contact-grid reveal">
+                    <div class="contact-info">
+                        <div class="contact-info-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Visit Our Office</h4>
+                                <p>372/2 SRI GANAPATHY NAGAR PETHANAIKEN PALAYAM,
+                                    M S S KULAM,
+                                    COIMATORE - 641 107, TAMILNADU, INDIA
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 9994084142</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>srilakshmiengg1985@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                 
+            
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
+                                <rect x="2" y="2" width="32" height="32" rx="4" stroke="#D4AF37" stroke-width="2"/>
+                                <rect x="8" y="8" width="8" height="8" fill="#D4AF37" opacity="0.8"/>
+                                <rect x="20" y="8" width="8" height="8" fill="#D4AF37" opacity="0.6"/>
+                                <rect x="8" y="20" width="8" height="8" fill="#D4AF37" opacity="0.4"/>
+                                <rect x="20" y="20" width="8" height="8" fill="#D4AF37" opacity="0.9"/>
+                            </svg>
+                        </span>
+                        <span class="logo-text">SRI LAKSHMI <span class="logo-accent">ENGINEERING WORKS</span></span>
+                    </a>
+                    <p class="footer-desc">Premium engineering solutions for windows, doors, systems and artificial turf. Crafting excellence since 2006.</p>
+                    
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services"> Windows</a></li>
+                        <li><a href="#services">Designer Doors</a></li>
+                        <li><a href="#services"> Fabrication work </a></li>
+                        <li><a href="#services"> Roofing </a></li>
+                        <li><a href="#services">Artificial Turf</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Business Bay, Tower A, Office 1204, Dubai
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            +971 50 123 4567
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            info@srilakshmiengineering.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SRI LAKSHMI ENGINEERING WORKS. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="admin.html">Admin</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/9994084142" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
